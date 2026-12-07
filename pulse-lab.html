@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse LAB · estudo de caso · Gabriel Henrique Lopes</title>
+<meta name="description" content="Estudo de caso do Pulse LAB, sistema de saúde e reposição de estoque de peças. Telas recriadas com dados fictícios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+body{margin:0;background:#F6F8F7}
+a{color:#1E6B64}a:hover{color:#17433F}
+.tb td,.tb th{padding:9px 10px;border-bottom:1px solid #E6EBEA;text-align:left;white-space:nowrap}
+.tb th{font-weight:700;color:#17433F;background:#E8F3F1;font-size:11px}
+.n{text-align:right !important;font-variant-numeric:tabular-nums}
+</style>
+<style>@media (max-width:640px){h1{font-size:40px !important}}</style>
+</head>
+<body>
+<nav style="font-family:Archivo,system-ui,sans-serif;background:#123632;padding:12px 24px"><a href="./" style="color:#B9DCD5;text-decoration:none;font-size:15px">&larr; Voltar ao currículo</a></nav>
+<div style="font-family:Archivo, system-ui, sans-serif; color:#14211F; background:#F6F8F7; font-size:16px; line-height:1.55">
+
+<header style="background:#17433F; color:#FFFFFF; padding:72px 24px 88px">
+<div style="max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; gap:56px; align-items:center">
+<div style="flex:1 1 440px; min-width:0; display:flex; flex-direction:column; gap:24px">
+<p style="margin:0; font-size:15px; color:#B9DCD5">Pulse LAB · Saúde &amp; Reposição de estoque</p>
+<h1 style="margin:0; font-size:56px; line-height:1.04; font-weight:800; font-stretch:112%; letter-spacing:-0.01em">Comprar, transferir ou esperar o que já está a caminho.</h1>
+<p style="margin:0; font-size:19px; color:#DCEDEA; max-width:560px">Um sistema de reposição de peças que responde, por peça e por filial, o que fazer com o estoque. Conduzi o projeto na área de Compras de uma rede de concessionárias de máquinas, do problema à operação diária.</p>
+<dl style="margin:8px 0 0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; max-width:560px">
+<div><dt style="font-size:13px; color:#9CCAC1">Meu papel</dt><dd style="margin:2px 0 0; font-weight:600">Dono do produto e das regras</dd></div>
+<div><dt style="font-size:13px; color:#9CCAC1">Período</dt><dd style="margin:2px 0 0; font-weight:600">Nov a dez de 2026</dd></div>
+<div><dt style="font-size:13px; color:#9CCAC1">Situação</dt><dd style="margin:2px 0 0; font-weight:600">Em uso pela equipe</dd></div>
+</dl>
+</div>
+<figure style="flex:1 1 520px; min-width:0; margin:0; background:#FFFFFF; color:#14211F; border-radius:14px; padding:20px; box-shadow:0 24px 60px rgba(0,0,0,0.28)">
+<div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap">
+<strong style="font-size:17px; font-stretch:110%">Todos os itens</strong>
+<span style="font-size:12px; color:#5E6B68">Fotografia de 04/12 · régua 60 a 120 dias</span>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:8px; margin:14px 0">
+
+<div style="background:#E3ECFA; border-radius:8px; padding:10px 12px"><div style="font-size:22px; font-weight:800; color:#1F3F7A">18</div><div style="font-size:12px; color:#3F4B48">itens a comprar</div></div>
+
+<div style="background:#FDECEA; border-radius:8px; padding:10px 12px"><div style="font-size:22px; font-weight:800; color:#A61B12">4</div><div style="font-size:12px; color:#3F4B48">em ruptura</div></div>
+
+<div style="background:#D7F0E0; border-radius:8px; padding:10px 12px"><div style="font-size:22px; font-weight:800; color:#1B6B3A">7</div><div style="font-size:12px; color:#3F4B48">para transferir</div></div>
+
+<div style="background:#F3F8F7; border-radius:8px; padding:10px 12px"><div style="font-size:22px; font-weight:800; color:#17433F">12</div><div style="font-size:12px; color:#3F4B48">em trânsito</div></div>
+
+</div>
+<div style="overflow-x:auto">
+<table class="tb" style="width:100%; border-collapse:collapse; font-size:12.5px">
+<thead><tr><th>Situação</th><th>Código</th><th>Descrição</th><th>Filial</th><th class="n">Disp.</th><th class="n">Giro/mês</th><th>Cobertura</th><th class="n">Comprar</th></tr></thead>
+<tbody>
+
+<tr><td><span style="display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#FDECEA; color:#A61B12">Ruptura</span></td><td style="font-weight:600">FX-20418</td><td>Filtro de combustível</td><td>Filial Sul</td><td class="n">0</td><td class="n">6</td><td><span style="display:inline-block; width:64px; height:6px; background:#EEF1F0; border-radius:3px; vertical-align:middle"><span style="display:block; height:6px; border-radius:3px; width:2%; background:#D9822B"></span></span> <span style="font-size:11px; color:#5E6B68">0 d</span></td><td class="n" style="font-weight:700">12</td></tr>
+
+<tr><td><span style="display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#D7F0E0; color:#1B6B3A">Transferir</span></td><td style="font-weight:600">FX-11902</td><td>Elemento de ar primário</td><td>Filial Norte</td><td class="n">1</td><td class="n">3</td><td><span style="display:inline-block; width:64px; height:6px; background:#EEF1F0; border-radius:3px; vertical-align:middle"><span style="display:block; height:6px; border-radius:3px; width:12%; background:#D9822B"></span></span> <span style="font-size:11px; color:#5E6B68">10 d</span></td><td class="n" style="font-weight:700">–</td></tr>
+
+<tr><td><span style="display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#FDEBD3; color:#8A4300">Falta</span></td><td style="font-weight:600">HD-55120</td><td>Mangueira hidráulica</td><td>Filial Centro</td><td class="n">2</td><td class="n">2,5</td><td><span style="display:inline-block; width:64px; height:6px; background:#EEF1F0; border-radius:3px; vertical-align:middle"><span style="display:block; height:6px; border-radius:3px; width:26%; background:#D9822B"></span></span> <span style="font-size:11px; color:#5E6B68">24 d</span></td><td class="n" style="font-weight:700">6</td></tr>
+
+<tr><td><span style="display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#E3ECFA; color:#1F3F7A">Em pedido</span></td><td style="font-weight:600">MT-30877</td><td>Junta do cabeçote</td><td>Filial Litoral</td><td class="n">1</td><td class="n">1</td><td><span style="display:inline-block; width:64px; height:6px; background:#EEF1F0; border-radius:3px; vertical-align:middle"><span style="display:block; height:6px; border-radius:3px; width:60%; background:#5BB5A6"></span></span> <span style="font-size:11px; color:#5E6B68">30 d + 4 a caminho</span></td><td class="n" style="font-weight:700">–</td></tr>
+
+<tr><td><span style="display:inline-block; padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#FBF1C7; color:#6B5200">Excesso</span></td><td style="font-weight:600">RD-70311</td><td>Roda-guia</td><td>Filial Oeste</td><td class="n">9</td><td class="n">0,4</td><td><span style="display:inline-block; width:64px; height:6px; background:#EEF1F0; border-radius:3px; vertical-align:middle"><span style="display:block; height:6px; border-radius:3px; width:100%; background:#E3B341"></span></span> <span style="font-size:11px; color:#5E6B68">675 d</span></td><td class="n" style="font-weight:700">–</td></tr>
+
+</tbody>
+</table>
+</div>
+<figcaption style="font-size:11px; color:#5E6B68; margin-top:10px">Tela recriada com códigos, filiais e quantidades fictícios.</figcaption>
+</figure>
+</div>
+</header>
+
+<main style="max-width:1200px; margin:0 auto; padding:0 24px">
+
+<section style="padding:88px 0 40px; display:flex; flex-wrap:wrap; gap:48px">
+<div style="flex:1 1 340px; min-width:0">
+<h2 style="margin:0; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">O ponto de partida</h2>
+</div>
+<div style="flex:2 1 560px; min-width:0; display:flex; flex-direction:column; gap:18px; font-size:17px">
+<p style="margin:0">A reposição de peças vivia num arquivo HTML grande, que cada comprador abria no próprio computador. Ele calculava bem, mas cada pessoa tinha a sua cópia da base, os pedidos aos fornecedores eram lançados à mão e ninguém sabia com certeza o que já estava faturado e a caminho.</p>
+<p style="margin:0">Na prática, isso gerava três problemas que custam dinheiro:</p>
+<ul style="margin:0; padding-left:20px; display:flex; flex-direction:column; gap:10px">
+<li><strong>Compra em dobro.</strong> A peça faturada e ainda na estrada não aparecia como "em pedido", e o sistema sugeria comprar de novo.</li>
+<li><strong>Compra no lugar de transferência.</strong> Faltava numa filial a peça que sobrava em outra, porque não havia uma visão única da rede.</li>
+<li><strong>Números diferentes na mesma reunião.</strong> Cada um trazia a sua fotografia do estoque, de um dia diferente.</li>
+</ul>
+</div>
+</section>
+
+<section style="padding:40px 0">
+<h2 style="margin:0 0 24px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">O que mudou</h2>
+<div style="overflow-x:auto; background:#FFFFFF; border-radius:12px; border:1px solid #D5DCDA">
+<table style="width:100%; border-collapse:collapse; font-size:16px">
+<thead><tr><th style="text-align:left; padding:16px 20px; width:22%; color:#5E6B68; font-weight:600"> </th><th style="text-align:left; padding:16px 20px; color:#5E6B68; font-weight:700">Antes</th><th style="text-align:left; padding:16px 20px; color:#17433F; font-weight:800; background:#E8F3F1">Com o Pulse LAB</th></tr></thead>
+<tbody>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Base de estoque</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Uma cópia em cada computador, de dias diferentes.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">Uma base central: quem publica atualiza para todos e cada versão fica registrada com autor e hora.</td></tr>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Pedido a caminho</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Lançado à mão em notas soltas; a nota faturada sumia da conta.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">Planilhas do portal do fornecedor importadas; o que está em aberto ou em trânsito desconta sozinho da compra.</td></tr>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Transferir ou comprar</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Decisão de cabeça, filial por filial.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">A transferência é sugerida antes da compra, com valor mínimo para valer o frete.</td></tr>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Parâmetros de cálculo</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Cada um ajustava a régua no próprio arquivo.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">Réguas centrais: só quem publica altera, e cada troca vai para a auditoria.</td></tr>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Quem vê o quê</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Arquivo inteiro para quem recebia o link.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">Acesso por pessoa, tela, aba e botão, conferido pelo banco a cada gravação.</td></tr>
+
+<tr><td style="padding:14px 20px; border-top:1px solid #E6EBEA; font-weight:700; vertical-align:top">Histórico</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; color:#3F4B48; vertical-align:top">Sem rastro do que mudou.</td><td style="padding:14px 20px; border-top:1px solid #E6EBEA; background:#F3F8F7; vertical-align:top">Rastro por peça e filial, e restauração de qualquer versão sem apagar nada.</td></tr>
+
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="padding:48px 0">
+<h2 style="margin:0 0 8px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">Três telas do dia a dia</h2>
+<p style="margin:0 0 28px; color:#3F4B48; max-width:720px">Recriadas com dados fictícios. A ideia em todas é a mesma: poucos números no topo, a tabela embaixo e a explicação recolhida para quem quiser.</p>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(340px,100%), 1fr)); gap:24px">
+
+<figure style="margin:0; background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:20px; display:flex; flex-direction:column; gap:14px">
+<strong style="font-size:18px; font-stretch:108%">Pedidos do fornecedor</strong>
+<div style="display:flex; flex-direction:column; gap:8px">
+
+<div style="display:flex; align-items:center; gap:10px; font-size:13px; border-bottom:1px solid #EEF1F0; padding-bottom:8px">
+<span style="flex:0 0 92px; text-align:center; padding:3px 0; border-radius:99px; font-size:11px; font-weight:700; background:#E3ECFA; color:#1F3F7A">Em trânsito</span>
+<span style="flex:1 1 auto; min-width:0"><b>FX-20418</b> <span style="color:#5E6B68">Filial Sul</span><br><span style="color:#3F4B48">NF 48.112 de 01/12, sem entrada ainda</span></span>
+<span style="font-weight:700; font-variant-numeric:tabular-nums">12 un.</span>
+</div>
+
+<div style="display:flex; align-items:center; gap:10px; font-size:13px; border-bottom:1px solid #EEF1F0; padding-bottom:8px">
+<span style="flex:0 0 92px; text-align:center; padding:3px 0; border-radius:99px; font-size:11px; font-weight:700; background:#FDECEA; color:#A61B12">BO 23 d</span>
+<span style="flex:1 1 auto; min-width:0"><b>HD-55120</b> <span style="color:#5E6B68">Filial Centro</span><br><span style="color:#3F4B48">Back order, prometido para 15/12</span></span>
+<span style="font-weight:700; font-variant-numeric:tabular-nums">6 un.</span>
+</div>
+
+<div style="display:flex; align-items:center; gap:10px; font-size:13px; border-bottom:1px solid #EEF1F0; padding-bottom:8px">
+<span style="flex:0 0 92px; text-align:center; padding:3px 0; border-radius:99px; font-size:11px; font-weight:700; background:#FDEBD3; color:#8A4300">Em separação</span>
+<span style="flex:1 1 auto; min-width:0"><b>MT-30877</b> <span style="color:#5E6B68">Filial Litoral</span><br><span style="color:#3F4B48">Pedido 7741, linha 3</span></span>
+<span style="font-weight:700; font-variant-numeric:tabular-nums">4 un.</span>
+</div>
+
+<div style="display:flex; align-items:center; gap:10px; font-size:13px; border-bottom:1px solid #EEF1F0; padding-bottom:8px">
+<span style="flex:0 0 92px; text-align:center; padding:3px 0; border-radius:99px; font-size:11px; font-weight:700; background:#D7F0E0; color:#1B6B3A">Recebido</span>
+<span style="flex:1 1 auto; min-width:0"><b>FX-11902</b> <span style="color:#5E6B68">Filial Norte</span><br><span style="color:#3F4B48">Entrada na filial em 28/11</span></span>
+<span style="font-weight:700; font-variant-numeric:tabular-nums">8 un.</span>
+</div>
+
+<div style="display:flex; align-items:center; gap:10px; font-size:13px; border-bottom:1px solid #EEF1F0; padding-bottom:8px">
+<span style="flex:0 0 92px; text-align:center; padding:3px 0; border-radius:99px; font-size:11px; font-weight:700; background:#F3F8F7; color:#17433F">Em aberto</span>
+<span style="flex:1 1 auto; min-width:0"><b>RD-70311</b> <span style="color:#5E6B68">Filial Oeste</span><br><span style="color:#3F4B48">Sem data prometida</span></span>
+<span style="font-weight:700; font-variant-numeric:tabular-nums">2 un.</span>
+</div>
+
+</div>
+<figcaption style="font-size:14px; color:#3F4B48">As planilhas do portal do fornecedor entram por upload. Cada linha ganha um estado, e só o que está em aberto ou em trânsito desconta da compra.</figcaption>
+</figure>
+
+<figure style="margin:0; background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:20px; display:flex; flex-direction:column; gap:14px">
+<strong style="font-size:18px; font-stretch:108%">Sugestão × pedido</strong>
+<div style="display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px">
+<div style="background:#E3ECFA; border-radius:8px; padding:12px"><div style="font-size:12px; color:#1F3F7A">Sugestão do e-mail</div><div style="font-size:26px; font-weight:800; color:#1F3F7A">71%</div><div style="font-size:12px; color:#3F4B48">acatado no pedido</div></div>
+<div style="background:#FDEBD3; border-radius:8px; padding:12px"><div style="font-size:12px; color:#8A4300">Giro do Pulse</div><div style="font-size:26px; font-weight:800; color:#8A4300">88%</div><div style="font-size:12px; color:#3F4B48">acatado no pedido</div></div>
+</div>
+<div style="overflow-x:auto"><table class="tb" style="width:100%; border-collapse:collapse; font-size:12.5px">
+<thead><tr><th>Código</th><th class="n">E-mail</th><th class="n">Pulse</th><th class="n">Pedido</th><th>Leitura</th></tr></thead>
+<tbody>
+
+<tr><td style="font-weight:600">FX-20418</td><td class="n">10</td><td class="n">12</td><td class="n">12</td><td><span style="padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#D7F0E0; color:#1B6B3A">atendido</span></td></tr>
+
+<tr><td style="font-weight:600">HD-55120</td><td class="n">8</td><td class="n">6</td><td class="n">6</td><td><span style="padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#F3F8F7; color:#17433F">estoque cobre</span></td></tr>
+
+<tr><td style="font-weight:600">FX-11902</td><td class="n">6</td><td class="n">0</td><td class="n">0</td><td><span style="padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#E3ECFA; color:#1F3F7A">transferir</span></td></tr>
+
+<tr><td style="font-weight:600">MT-30877</td><td class="n">4</td><td class="n">4</td><td class="n">2</td><td><span style="padding:2px 8px; border-radius:99px; font-size:11px; font-weight:700; background:#FDEBD3; color:#8A4300">parcial</span></td></tr>
+
+</tbody>
+</table></div>
+<figcaption style="font-size:14px; color:#3F4B48">Compara a sugestão que o fornecedor manda por e-mail com o giro real e com o pedido feito no portal, lido direto do PDF.</figcaption>
+</figure>
+
+<figure style="margin:0; background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:20px; display:flex; flex-direction:column; gap:14px">
+<strong style="font-size:18px; font-stretch:108%">Mapa de calor da rede</strong>
+<div style="display:grid; grid-template-columns:110px repeat(4, minmax(0,1fr)); gap:4px; font-size:12px">
+<span></span><span style="color:#5E6B68; text-align:center">Filtros</span><span style="color:#5E6B68; text-align:center">Rodante</span><span style="color:#5E6B68; text-align:center">Hidráulica</span><span style="color:#5E6B68; text-align:center">Motor</span>
+
+<span style="align-self:center; font-weight:600">Filial Norte</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">92%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">81%</span>
+
+<span style="background:#F2B36B; color:#4A2600; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">64%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">88%</span>
+
+
+<span style="align-self:center; font-weight:600">Filial Sul</span>
+
+<span style="background:#B42318; color:#FFFFFF; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">41%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">77%</span>
+
+<span style="background:#F2B36B; color:#4A2600; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">70%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">90%</span>
+
+
+<span style="align-self:center; font-weight:600">Filial Centro</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">85%</span>
+
+<span style="background:#F2B36B; color:#4A2600; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">58%</span>
+
+<span style="background:#B42318; color:#FFFFFF; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">46%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">79%</span>
+
+
+<span style="align-self:center; font-weight:600">Filial Litoral</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">95%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">88%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">83%</span>
+
+<span style="background:#F2B36B; color:#4A2600; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">67%</span>
+
+
+<span style="align-self:center; font-weight:600">Filial Oeste</span>
+
+<span style="background:#F2B36B; color:#4A2600; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">73%</span>
+
+<span style="background:#B42318; color:#FFFFFF; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">38%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">86%</span>
+
+<span style="background:#9FD3CB; color:#0F3B35; border-radius:4px; text-align:center; padding:9px 0; font-weight:700; font-variant-numeric:tabular-nums">91%</span>
+
+
+</div>
+<div style="display:flex; gap:14px; font-size:12px; color:#3F4B48; flex-wrap:wrap">
+<span><span style="display:inline-block; width:10px; height:10px; border-radius:2px; background:#B42318; vertical-align:middle"></span> abaixo de 50% do alvo</span>
+<span><span style="display:inline-block; width:10px; height:10px; border-radius:2px; background:#F2B36B; vertical-align:middle"></span> atenção</span>
+<span><span style="display:inline-block; width:10px; height:10px; border-radius:2px; background:#9FD3CB; vertical-align:middle"></span> no alvo</span>
+</div>
+<figcaption style="font-size:14px; color:#3F4B48">Percentual de itens atendidos por filial e grupo. Clicar numa célula abre as peças que puxam o número para baixo.</figcaption>
+</figure>
+
+</div>
+</section>
+
+<section style="padding:48px 0">
+<h2 style="margin:0 0 28px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">Decisões que fizeram diferença</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px,100%), 1fr)); gap:32px 40px">
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Não reescrever o que já funcionava</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">O arquivo original continua intacto, byte a byte, e o build confere a assinatura dele antes de publicar. Tudo o que é novo entra em módulos ao redor, então o cálculo que a equipe já confiava não mudou.</p>
+</div>
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Guardar só a diferença</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">Cada publicação grava apenas as linhas que mudaram e é conferida antes do envio. O espaço usado pela base e pelo rastro caiu cerca de 80%, o que manteve o projeto no plano gratuito do banco.</p>
+</div>
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Trânsito é pedido</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">Nota faturada e ainda sem entrada na filial conta como "em pedido". Foi a regra que acabou com a compra em dobro da peça que já estava na estrada.</p>
+</div>
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Transferir antes de comprar</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">A sugestão olha primeiro a sobra das outras filiais, com valor mínimo para valer o frete, e só depois manda comprar o que falta.</p>
+</div>
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Nada automático no que custa dinheiro</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">O sistema sugere compra, transferência e preço, mas não executa nenhuma. Quem decide é sempre uma pessoa, e cada decisão fica registrada.</p>
+</div>
+
+<div style="border-top:3px solid #1E6B64; padding-top:16px">
+<h3 style="margin:0 0 8px; font-size:19px; line-height:1.25; font-weight:700">Regras no banco, não só na tela</h3>
+<p style="margin:0; color:#3F4B48; font-size:15.5px">Permissões e réguas são conferidas pelo próprio banco em toda gravação. Esconder um botão não basta: quem não pode, não grava.</p>
+</div>
+
+</div>
+</section>
+
+<section style="padding:48px 0">
+<h2 style="margin:0 0 8px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">Como o trabalho andou</h2>
+<p style="margin:0 0 28px; color:#3F4B48; max-width:760px">Eu defini o problema, as regras de negócio e aprovei cada mudança. O código foi escrito com apoio de IA (Claude). Toda alteração passou pelo mesmo caminho:</p>
+<ol style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px">
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">1</div>
+<div style="font-weight:700; margin-top:4px">Diagnóstico</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">Entender o caso com dados reais antes de mexer.</div>
+</li>
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">2</div>
+<div style="font-weight:700; margin-top:4px">Proposta</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">Opções escritas, com o que muda para quem usa.</div>
+</li>
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">3</div>
+<div style="font-weight:700; margin-top:4px">Aprovação</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">Nenhuma mudança começa sem o meu sim.</div>
+</li>
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">4</div>
+<div style="font-weight:700; margin-top:4px">Teste</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">Testes automáticos e banco de teste antes de publicar.</div>
+</li>
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">5</div>
+<div style="font-weight:700; margin-top:4px">Registro</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">Cada entrega comentada no quadro de tarefas.</div>
+</li>
+
+<li style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:10px; padding:16px">
+<div style="font-size:28px; font-weight:800; color:#1E6B64; font-stretch:115%">6</div>
+<div style="font-weight:700; margin-top:4px">Publicação</div>
+<div style="font-size:14px; color:#3F4B48; margin-top:4px">No ar e conferida no site depois de publicada.</div>
+</li>
+
+</ol>
+</section>
+
+<section style="padding:48px 0">
+<h2 style="margin:0 0 28px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">O projeto em números</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px">
+
+<div style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:22px">
+<div style="font-size:44px; line-height:1; font-weight:800; color:#17433F; font-stretch:115%">50</div>
+<div style="margin-top:10px; font-size:15px; color:#3F4B48">módulos novos em volta do sistema original</div>
+</div>
+
+<div style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:22px">
+<div style="font-size:44px; line-height:1; font-weight:800; color:#17433F; font-stretch:115%">36</div>
+<div style="margin-top:10px; font-size:15px; color:#3F4B48">scripts de banco, aplicados um a um com aprovação</div>
+</div>
+
+<div style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:22px">
+<div style="font-size:44px; line-height:1; font-weight:800; color:#17433F; font-stretch:115%">59</div>
+<div style="margin-top:10px; font-size:15px; color:#3F4B48">roteiros de teste automático</div>
+</div>
+
+<div style="background:#FFFFFF; border:1px solid #D5DCDA; border-radius:12px; padding:22px">
+<div style="font-size:44px; line-height:1; font-weight:800; color:#17433F; font-stretch:115%">−80%</div>
+<div style="margin-top:10px; font-size:15px; color:#3F4B48">de espaço com o armazenamento por diferença</div>
+</div>
+
+</div>
+</section>
+
+<section style="padding:48px 0 96px">
+<h2 style="margin:0 0 20px; font-size:36px; line-height:1.1; font-weight:800; font-stretch:110%; color:#17433F">Tecnologias</h2>
+<ul style="list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:10px">
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">JavaScript</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">HTML e CSS</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Supabase (Postgres)</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Segurança por linha (RLS)</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Autenticação e armazenamento</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Tempo real</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Vercel</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Funções serverless</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">ExcelJS</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Leitura de PDF</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Testes com PGlite</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Testes ponta a ponta</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Git com commits assinados</li>
+
+<li style="background:#E8F3F1; color:#17433F; border-radius:99px; padding:8px 16px; font-size:15px; font-weight:600">Trello</li>
+
+</ul>
+</section>
+
+</main>
+
+<footer style="background:#17433F; color:#DCEDEA; padding:48px 24px">
+<div style="max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; align-items:flex-end">
+<div>
+<div style="font-size:28px; font-weight:800; color:#FFFFFF; font-stretch:112%">Gabriel Henrique Lopes</div>
+<div style="font-size:16px">Compras e sistemas de reposição de estoque</div>
+</div>
+<div style="font-size:15px"><a href="mailto:Bielkope@gmail.com" style="color:#B9DCD5">Bielkope@gmail.com</a> · <a href="./" style="color:#B9DCD5">Currículo</a></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
